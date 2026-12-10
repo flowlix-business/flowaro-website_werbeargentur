@@ -289,10 +289,11 @@ document.getElementById('svc').innerHTML=svc.map(s=>`<div class="card"><div clas
 /* Neue Videos: Datei in /videos legen und hier eine Zeile ergänzen */
 const vids=[
  {t:'Glow Serum',s:'Hautpflege · 16 s',f:'glow-serum'},
+ {t:'Flammhof',s:'Gastronomie · 22 s',f:'flammhof'},
+ {t:'Flowaro',s:'Unsere eigene Werbung · 15 s',f:'flowaro'},
  {t:'Aurelune Parfum',s:'Parfum · 14 s',f:'aurelune'},
  {t:'Velvet Red',s:'Lippenstift · 10 s',f:'velvet-red'},
- {t:'Snap Mode',s:'Mode · 8 s',f:'snap-mode'},
- {t:'Flowaro',s:'Unsere eigene Werbung · 15 s',f:'flowaro'}
+ {t:'Snap Mode',s:'Mode · 8 s',f:'snap-mode'}
 ];
 const reel=document.getElementById('reel');
 reel.innerHTML=vids.map(v=>`<div class="slot"><div class="frame has"><video src="videos/${v.f}.mp4" poster="videos/${v.f}.jpg" controls playsinline preload="none"></video></div><h3>${v.t}</h3><span>${v.s}</span></div>`).join('');
