@@ -58,7 +58,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .ph{position:absolute;bottom:-40px;width:40%;aspect-ratio:9/19;border-radius:34px;background:var(--dk);padding:10px;box-shadow:0 30px 60px rgba(20,18,31,.35)}
 .ph .scr{width:100%;height:100%;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(160deg,#2a2540,#14121f)}
 .ph:nth-child(1){left:2%;transform:rotate(-8deg);bottom:-70px}.ph:nth-child(2){left:30%;z-index:2;bottom:-20px}.ph:nth-child(3){left:58%;transform:rotate(7deg);bottom:-80px}
-.ph:nth-child(2) .scr{background:linear-gradient(170deg,#ff8a6e,#ff5a3c 45%,#3a1d4a)}
+.ph .scr img,.ph .scr video{width:100%;height:100%;object-fit:cover;display:block}
 .play{position:absolute;inset:0;display:grid;place-items:center}.play b{width:58px;height:58px;border-radius:50%;background:var(--li);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(215,255,58,.2)}
 .play b::after{content:"";border-left:16px solid var(--dk);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
 .ui{position:absolute;left:12px;right:12px;bottom:16px;color:#fff;font-size:12px}.ui div{height:6px;border-radius:3px;background:rgba(255,255,255,.55);margin-top:6px}.ui div+div{width:60%}
@@ -74,9 +74,9 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     <div class="cta"><a class="btn fill" href="#kontakt">Projekt anfragen</a><a class="btn" href="#portfolio">Beispiele ansehen</a></div>
   </div>
   <div class="phones" aria-hidden="true">
-    <div class="ph"><div class="scr"><div class="play"><b></b></div><div class="ui">@deine.marke<div></div><div></div></div></div></div>
-    <div class="ph"><div class="scr"><span class="bar"></span><div class="play"><b></b></div><div class="ui">@deine.marke<div></div><div></div></div></div></div>
-    <div class="ph"><div class="scr"><div class="play"><b></b></div><div class="ui">@deine.marke<div></div><div></div></div></div></div>
+    <div class="ph"><div class="scr"><img src="videos/velvet-red.jpg" alt=""></div></div>
+    <div class="ph"><div class="scr"><video src="videos/aurelune.mp4" poster="videos/aurelune.jpg" autoplay muted loop playsinline preload="metadata"></video></div></div>
+    <div class="ph"><div class="scr"><img src="videos/snap-mode.jpg" alt=""></div></div>
   </div>
 </div></section>
 
@@ -114,7 +114,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     <div class="rbtns"><button type="button" id="prev" aria-label="Zurück">←</button><button type="button" id="next" aria-label="Weiter">→</button></div>
   </div>
   <div class="reel" id="reel" tabindex="0" aria-label="Video-Galerie"></div>
-  <p class="note" style="color:#8f89a3">Platzhalter: Hier kommen eure fertigen Videos hinein.</p>
+  <p class="note" style="color:#8f89a3">Beispielproduktionen von Flowaro, komplett mit KI erstellt.</p>
 </div></section>
 
 <style>
@@ -286,17 +286,17 @@ const svc=[
 ];
 document.getElementById('svc').innerHTML=svc.map(s=>`<div class="card"><div class="ico"><svg viewBox="0 0 24 24">${s[2]}</svg></div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 
-/* Videos: src später eintragen, z. B. 'videos/moonbear.mp4' */
+/* Neue Videos: Datei in /videos legen und hier eine Zeile ergänzen */
 const vids=[
- {t:'Beauty / Kosmetik',s:'Produktvideo · 15 s',src:''},
- {t:'Mode',s:'Reel · 20 s',src:''},
- {t:'Food & Drinks',s:'Short · 15 s',src:''},
- {t:'Tech-Gadget',s:'TikTok · 25 s',src:''},
- {t:'Lokales Geschäft',s:'Reel · 30 s',src:''},
- {t:'Eigene Marke',s:'Short · 20 s',src:''}
+ {t:'Aurelune Parfum',s:'Parfum · 14 s',f:'aurelune'},
+ {t:'Velvet Red',s:'Lippenstift · 10 s',f:'velvet-red'},
+ {t:'Glow Serum',s:'Hautpflege · 16 s',f:'glow-serum'},
+ {t:'Snap Mode',s:'Mode · 8 s',f:'snap-mode'},
+ {t:'Flowaro',s:'Unsere eigene Werbung · 15 s',f:'flowaro'}
 ];
 const reel=document.getElementById('reel');
-reel.innerHTML=vids.map(v=>`<div class="slot"><div class="frame${v.src?' has':''}">${v.src?`<video src="${v.src}" controls playsinline preload="metadata"></video>`:'<div class="empty"><b></b>Video folgt</div>'}</div><h3>${v.t}</h3><span>${v.s}</span></div>`).join('');
+reel.innerHTML=vids.map(v=>`<div class="slot"><div class="frame has"><video src="videos/${v.f}.mp4" poster="videos/${v.f}.jpg" controls playsinline preload="none"></video></div><h3>${v.t}</h3><span>${v.s}</span></div>`).join('');
+reel.addEventListener('play',e=>{reel.querySelectorAll('video').forEach(x=>{if(x!==e.target)x.pause()})},true);
 const step=d=>{const w=reel.querySelector('.slot').offsetWidth+18;reel.scrollBy({left:d*w,behavior:'smooth'})};
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
 reel.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
