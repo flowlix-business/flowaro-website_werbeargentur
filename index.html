@@ -172,7 +172,7 @@ input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border-radiu
   <div>
     <h2>Lass uns dein nächstes Video machen.</h2>
     <p>Schreib uns kurz, worum es geht. Wir melden uns innerhalb von 24 Stunden mit einer Idee und einem Angebot.</p>
-    <p class="direct">flowaro.business@gmail.com<br>+43 677 636 912 83</p>
+    <p class="direct">info@flowaro.net<br>+43 677 636 912 83</p>
     <p><a href="https://www.instagram.com/">Instagram</a></p>
   </div>
   <form id="f" novalidate>
@@ -203,7 +203,7 @@ body.lg #home{display:none}body.lg .legal.on{display:block}
   <h2>Medieninhaber und Diensteanbieter</h2>
   <p>Lukas Gehring, handelnd unter der Bezeichnung „Flowaro“<br><span class="miss">Anschrift fehlt noch: Straße, Hausnummer, PLZ, Ort, Österreich</span></p>
   <h2>Kontakt</h2>
-  <p>E-Mail: flowaro.business@gmail.com<br>Telefon: +43 677 636 912 83</p>
+  <p>E-Mail: info@flowaro.net<br>Telefon: +43 677 636 912 83</p>
   <h2>Unternehmensgegenstand</h2>
   <p>Werbeagentur: Konzeption und Produktion von KI-gestützten Werbe- und Kurzvideos für Unternehmen.</p>
   <h2>Rechtsform und Gewerbe</h2>
@@ -224,7 +224,7 @@ body.lg #home{display:none}body.lg .legal.on{display:block}
   <h1>Datenschutzerklärung</h1>
   <p>Der Schutz deiner Daten ist uns wichtig. Wir verarbeiten personenbezogene Daten ausschließlich auf Grundlage der Datenschutz-Grundverordnung (DSGVO) und des österreichischen Datenschutzgesetzes (DSG).</p>
   <h2>Verantwortlicher</h2>
-  <p>Lukas Gehring (Flowaro), <span class="miss">Anschrift ergänzen</span><br>E-Mail: flowaro.business@gmail.com, Telefon: +43 677 636 912 83</p>
+  <p>Lukas Gehring (Flowaro), <span class="miss">Anschrift ergänzen</span><br>E-Mail: info@flowaro.net, Telefon: +43 677 636 912 83</p>
   <h2>Kontaktaufnahme</h2>
   <p>Wenn du uns per E-Mail, Telefon oder über das Anfrageformular kontaktierst, verarbeiten wir deine Angaben (Name, Firma, E-Mail, Nachricht) zur Bearbeitung der Anfrage und für Anschlussfragen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. lit. f (berechtigtes Interesse an der Beantwortung). Formularanfragen werden über den Formular-Weiterleitungsdienst FormSubmit (formsubmit.co) an unser E-Mail-Postfach übermittelt; dabei kann eine Verarbeitung außerhalb der EU erfolgen. Auf dieser Website selbst werden keine Formulardaten gespeichert. Für den E-Mail-Verkehr nutzen wir Gmail (Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irland); dabei kann eine Übermittlung in die USA erfolgen, abgesichert über das EU-US Data Privacy Framework.</p>
   <h2>Speicherdauer</h2>
@@ -237,7 +237,7 @@ body.lg #home{display:none}body.lg .legal.on{display:block}
   <p>Wir verlinken auf unser Profil bei Instagram (Meta Platforms Ireland Ltd.). Es handelt sich um einen einfachen Link, nicht um eingebettete Inhalte. Erst wenn du ihn anklickst, gelten die Datenschutzbestimmungen von Instagram.</p>
   <h2>Deine Rechte</h2>
   <ul><li>Auskunft (Art. 15 DSGVO)</li><li>Berichtigung (Art. 16) und Löschung (Art. 17)</li><li>Einschränkung der Verarbeitung (Art. 18)</li><li>Datenübertragbarkeit (Art. 20)</li><li>Widerspruch (Art. 21) und Widerruf einer Einwilligung</li></ul>
-  <p>Wende dich dafür an flowaro.business@gmail.com. Wenn du meinst, dass die Verarbeitung deiner Daten gegen das Datenschutzrecht verstößt, kannst du dich bei der Österreichischen Datenschutzbehörde beschweren: Barichgasse 40–42, 1030 Wien, www.dsb.gv.at.</p>
+  <p>Wende dich dafür an info@flowaro.net. Wenn du meinst, dass die Verarbeitung deiner Daten gegen das Datenschutzrecht verstößt, kannst du dich bei der Österreichischen Datenschutzbehörde beschweren: Barichgasse 40–42, 1030 Wien, www.dsb.gv.at.</p>
 </section>
 
 <section class="band legal" id="agb">
@@ -332,10 +332,10 @@ f.addEventListener('submit',e=>{e.preventDefault();
  const sb=document.getElementById('sb');sb.disabled=true;sb.textContent='Wird gesendet …';
  const msg=(txt,href)=>{ok.style.display='block';ok.innerHTML='';const t=document.createElement('p');t.style.margin=href?'0 0 10px':'0';t.textContent=txt;ok.append(t);
   if(href){const a=document.createElement('a');a.href=href;a.textContent='Per E-Mail-Programm senden';a.className='btn fill';ok.append(a)}};
- fetch('https://formsubmit.co/ajax/flowaro.business@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+ fetch('https://formsubmit.co/ajax/info@flowaro.net',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
   body:JSON.stringify({_subject:subj,_template:'table',_captcha:'false',Name:val('n'),Firma:val('c'),email:val('e'),Paket:val('p'),Nachricht:val('m')})})
  .then(r=>r.json()).then(d=>{if(String(d.success)!=='true')throw 0;msg('Danke! Deine Anfrage ist bei uns eingegangen. Wir melden uns innerhalb von 24 Stunden.');f.reset()})
- .catch(()=>msg('Das Senden hat gerade nicht geklappt. Du kannst die Anfrage direkt per E-Mail schicken: flowaro.business@gmail.com','mailto:flowaro.business@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)))
+ .catch(()=>msg('Das Senden hat gerade nicht geklappt. Du kannst die Anfrage direkt per E-Mail schicken: info@flowaro.net','mailto:info@flowaro.net?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)))
  .finally(()=>{sb.disabled=false;sb.textContent='Anfrage senden'});
 });
 
