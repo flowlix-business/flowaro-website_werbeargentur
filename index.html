@@ -11,245 +11,334 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#ff5a3c">
+<meta name="theme-color" content="#08080a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Flowaro">
 <meta property="og:locale" content="de_AT">
 <meta property="og:url" content="https://flowaro.net/">
 <meta property="og:title" content="Flowaro – KI-Werbevideos für Marken">
 <meta property="og:description" content="KI-gestützte Werbevideos für Reels, TikTok und YouTube Shorts. Persönlich betreut, ohne teuren Dreh.">
-<meta property="og:image" content="https://flowaro.net/videos/glow-serum.jpg">
+<meta property="og:image" content="https://flowaro.net/videos/solva.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Flowaro","url":"https://flowaro.net/","logo":"https://flowaro.net/icon-512.png","image":"https://flowaro.net/videos/glow-serum.jpg","email":"info@flowaro.net","description":"KI-gestützte Werbevideos für Reels, TikTok und YouTube Shorts.","areaServed":["AT","DE","CH"]}</script>
-<meta name="claude:search" content="Neugestaltete Website der Werbeagentur Flowaro für KI-Werbevideos im Hochformat. Besucher sehen ein großes Handy mit laufendem Werbevideo, ein Video-Portfolio, Vorteile, Ablauf, Pakete, einen persönlichen Ansprechpartner, FAQ und ein Anfrageformular. Klares, helles Layout mit Korall-Akzent und dunklem Portfolio-Band; Impressum, Datenschutz und AGB als eigene Ansichten.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Flowaro","url":"https://flowaro.net/","logo":"https://flowaro.net/icon-512.png","image":"https://flowaro.net/videos/solva.jpg","email":"info@flowaro.net","description":"KI-gestützte Werbevideos für Reels, TikTok und YouTube Shorts.","areaServed":["AT","DE","CH"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,800;125,900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: ruhig, souverän, persönlich – Agentur mit Gesicht statt Werbe-Lärm
-   IDEA: ein Studio-Monitor: Videos stehen im Mittelpunkt, alles andere tritt zurück
-   PICTURE: großes Handy mit laufendem Glow-Serum-Spot, zwei Spots dahinter gestaffelt
-   COLOUR and TYPE: Weiß, Tinte #0f0f14, Korall #ff5a3c nur als Akzent; Plus Jakarta Sans + Inter
-   LAYOUT: luftige Bänder, dunkles Portfolio-Band, persönlicher Kontaktblock vor dem Formular */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f14);--ink:light-dark(#0f0f14,#f2f1f5);--soft:light-dark(#f4f4f6,#18181f);--mut:light-dark(#5c5b66,#a9a8b4);--line:light-dark(#e6e5ea,#2a2a33);--co:#ff5a3c;--co2:light-dark(#e3401f,#ff7a5f);--dk:#0f0f14}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--bg:#08080a;--bg2:#101013;--card:#131317;--ink:#f4f3f0;--mut:#9b9aa3;--line:rgba(255,255,255,.09);--co:#ff5a3c;--co2:#ffb36b;--grad:linear-gradient(100deg,#ff5a3c,#ff8a4c 45%,#ffc27a);--disp:"Archivo",Inter,sans-serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .5em;font-weight:800;letter-spacing:-.02em}
-h2{font-size:clamp(30px,4vw,46px)}h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
-p{margin:0 0 1em;max-width:62ch}a{color:inherit}
-.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
-.lead{font-size:18.5px;color:var(--mut)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);cursor:pointer;font-size:16px;background:var(--bg);color:var(--ink);transition:transform .15s}
-.btn:hover{transform:translateY(-1px)}.btn.fill{background:var(--co);border-color:var(--co);color:#fff}.btn.ink{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:var(--co);color:#fff}
+h1,h2,h3{font-family:var(--disp);font-stretch:112%;font-weight:800;line-height:1;letter-spacing:-.035em;margin:0 0 .45em;text-wrap:balance}
+h2{font-size:clamp(36px,5.6vw,76px)}h3{font-size:20px;letter-spacing:-.02em;line-height:1.15}
+p{margin:0 0 1em;max-width:60ch}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(80px,11vw,150px) 0;position:relative}
+.lead{font-size:clamp(17px,1.5vw,19.5px);color:var(--mut)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--co)}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{--x:0px;--y:0px;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);cursor:pointer;transform:translate(var(--x),var(--y));transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,border-color .25s;overflow:hidden;isolation:isolate;font-family:inherit}
+.btn:hover{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.08)}
+.btn.fill{background:var(--co);border-color:var(--co);color:#fff;box-shadow:0 10px 40px -10px rgba(255,90,60,.7)}
+.btn.fill::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn.fill:hover::after{transform:translateX(120%)}
+.btn .ar{transition:transform .25s}.btn:hover .ar{transform:translateX(4px)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--co);outline-offset:3px}
 .note{font-size:13px;color:var(--mut)}
-html{scroll-padding-top:76px;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* grain + cursor light */
+body::before{content:"";position:fixed;inset:-50%;z-index:100;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-4%)}60%{transform:translate(-4%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.glow{position:fixed;left:0;top:0;width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(255,90,60,.13),transparent 65%);transform:translate(var(--mx,50vw),var(--my,30vh));transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+main,footer,nav,.legal{position:relative;z-index:1}
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.split .w>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*55ms + .1s)}
+.split.in .w>span{transform:none}
+.bar{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(var(--p,0));background:var(--grad);z-index:60}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv,.split .w>span{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-
+<div class="bar" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
 <style>
-.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:12px max(5vw,16px)}
-.logo{font-family:"Plus Jakarta Sans";font-weight:800;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:9px;letter-spacing:-.03em}
-.logo i{width:22px;height:22px;border-radius:7px;background:var(--co);display:inline-grid;place-items:center}
-.logo i::after{content:"";border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
-.links{display:flex;gap:4px 22px;flex-wrap:wrap;margin-left:auto;font-weight:500;font-size:15px}
-.links a{text-decoration:none;padding:8px 0;color:var(--mut)}.links a:hover{color:var(--ink)}
-.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-@media(max-width:860px){.links{order:3;margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}.nav .btn{margin-left:auto}}
+.nav{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
+.nav .in{pointer-events:auto;max-width:1240px;margin:0 auto;width:calc(100% - 2*max(4vw,12px));display:flex;align-items:center;gap:22px;padding:10px 10px 10px 22px;border-radius:999px;border:1px solid transparent;transition:background .4s,border-color .4s,backdrop-filter .4s}
+.nav.s .in{background:rgba(14,14,17,.66);border-color:var(--line);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4)}
+.logo{display:flex;align-items:center;text-decoration:none}.logo img{height:28px;width:auto;display:block}
+.links{display:flex;gap:4px;margin-left:auto;font-size:15px;font-weight:500}
+.links a{position:relative;text-decoration:none;padding:9px 14px;border-radius:999px;color:var(--mut);transition:color .2s,background .2s}
+.links a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.mb{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);cursor:pointer;place-items:center}
+.mb i,.mb i::before,.mb i::after{display:block;width:16px;height:1.5px;background:currentColor;position:relative;transition:transform .3s}
+.mb i::before,.mb i::after{content:"";position:absolute;left:0}.mb i::before{top:-5px}.mb i::after{top:5px}
+.nav.o .mb i{background:transparent}.nav.o .mb i::before{transform:translateY(5px) rotate(45deg)}.nav.o .mb i::after{transform:translateY(-5px) rotate(-45deg)}
+@media(max-width:900px){
+ .mb{display:grid}.nav .btn{margin-left:auto}.nav .in{padding-left:18px}
+ .links{position:fixed;inset:0;z-index:-1;margin:0;flex-direction:column;justify-content:center;align-items:flex-start;gap:0;padding:0 8vw;background:rgba(8,8,10,.96);backdrop-filter:blur(20px);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+ .links a{font:800 clamp(38px,10vw,60px)/1.15 var(--disp);font-stretch:112%;letter-spacing:-.03em;color:var(--ink);padding:6px 0;background:none!important}
+ .nav.o .links{opacity:1;visibility:visible}
+}
+@media(max-width:420px){.nav .btn{display:none}.mb{margin-left:auto}}
 </style>
-<nav class="nav" aria-label="Hauptnavigation"><div class="wrap">
-  <a class="logo" href="#start"><i></i>flowaro</a>
-  <div class="links"><a href="#arbeiten">Arbeiten</a><a href="#warum">Warum Flowaro</a><a href="#ablauf">Ablauf</a><a href="#pakete">Pakete</a><a href="#team">Team</a><a href="#faq">FAQ</a></div>
-  <a class="btn fill" href="#kontakt">Erstgespräch</a>
+<nav class="nav" aria-label="Hauptnavigation"><div class="in">
+  <a class="logo" href="#start" aria-label="Flowaro Startseite"><img src="logo.svg" alt="flowaro" width="107" height="28"></a>
+  <div class="links" id="links"><a href="#arbeiten">Arbeiten</a><a href="#warum">Warum wir</a><a href="#ablauf">Ablauf</a><a href="#pakete">Pakete</a><a href="#team">Team</a><a href="#faq">FAQ</a></div>
+  <a class="btn fill mag" href="#kontakt">Erstgespräch</a>
+  <button class="mb" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="links"><i></i></button>
 </div></nav>
 
 <main id="home">
 <style>
-.hero{padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(40px,6vw,88px);overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(38px,5.6vw,70px);margin-bottom:.35em}
-.hero h1 span{color:var(--co2)}
-.pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:14px;font-weight:500;margin-bottom:22px}
-.pill b{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 30px}
-.facts{display:flex;gap:10px 28px;flex-wrap:wrap;padding-top:22px;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
-.facts strong{display:block;color:var(--ink);font-size:17px}
-.stage{position:relative;height:clamp(460px,48vw,600px)}
-.stage::before{content:"";position:absolute;inset:8% 4% 4%;border-radius:40px;background:radial-gradient(circle at 60% 40%,rgba(255,90,60,.28),transparent 62%)}
-.ph{position:absolute;aspect-ratio:9/19;border-radius:36px;background:#0f0f14;padding:9px;box-shadow:0 40px 80px -20px rgba(15,15,20,.45)}
-.ph>*{width:100%;height:100%;object-fit:cover;border-radius:28px;display:block}
-.ph.main{height:100%;left:50%;transform:translateX(-50%);z-index:3}
-.ph.l{height:72%;left:2%;top:14%;transform:rotate(-7deg);z-index:1;opacity:.92}
-.ph.r{height:72%;right:2%;top:14%;transform:rotate(7deg);z-index:1;opacity:.92}
-.tag{position:absolute;z-index:4;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:13.5px;box-shadow:0 14px 30px -12px rgba(15,15,20,.3);display:flex;gap:10px;align-items:center}
-.tag i{width:30px;height:30px;border-radius:9px;background:var(--co);display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700}
-.tag.a{left:0;bottom:12%}.tag.b{right:0;top:8%}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.stage{height:480px}}
-@media(max-width:480px){.ph.l,.ph.r{display:none}.tag.a{left:-4px}.tag.b{right:-4px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:130px 0 70px;overflow:hidden}
+.hero .wrap{width:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,60px);align-items:center;position:relative;z-index:2}
+#globe{position:absolute;z-index:0;top:50%;right:-8vw;width:min(78vw,980px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none;opacity:.95}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,var(--bg));z-index:1;pointer-events:none}
+.hero h1{font-size:clamp(40px,5.6vw,86px);font-stretch:112%;font-weight:900;letter-spacing:-.045em;line-height:.93;margin-bottom:.32em}
+.rot{display:inline-grid;vertical-align:baseline;overflow:hidden;height:1.6em;color:var(--ink);font-weight:600}
+.rot span{grid-area:1/1;transform:translateY(110%);transition:transform .8s cubic-bezier(.7,0,.2,1)}
+.rot span.on{transform:none}.rot span.out{transform:translateY(-110%)}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:rgba(255,255,255,.04);backdrop-filter:blur(8px);padding:8px 16px 8px 12px;border-radius:999px;font-size:14px;color:#d8d7dc;margin-bottom:28px}
+.pill b{width:8px;height:8px;border-radius:50%;background:#2fdc7a;box-shadow:0 0 0 0 rgba(47,220,122,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(47,220,122,0)}100%{box-shadow:0 0 0 0 rgba(47,220,122,0)}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:34px 0 0}
+.phone{position:relative;justify-self:center;width:min(280px,66vw);aspect-ratio:9/19.2;border-radius:46px;padding:10px;background:linear-gradient(160deg,#2a2a31,#0c0c0f 40%,#1c1c22);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 60px 120px -30px rgba(0,0,0,.9),0 0 120px -20px rgba(255,90,60,.45);transform:perspective(1200px) rotateY(var(--ry,-10deg)) rotateX(var(--rx,4deg));transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:37px;display:block;background:#000}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:84px;height:24px;margin-left:-42px;border-radius:20px;background:#000;z-index:2}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;background:rgba(20,20,24,.72);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-size:13px;white-space:nowrap;box-shadow:0 20px 40px -16px rgba(0,0,0,.7);animation:float 6s ease-in-out infinite}
+.chip strong{display:block;font-size:14px}.chip small{color:var(--mut)}
+.chip i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--grad);font-style:normal;font-weight:800;color:#fff;font-size:12px}
+.chip.a{left:-26%;top:18%}.chip.b{right:-22%;bottom:20%;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-12px)}}
+.scrollhint{position:absolute;z-index:3;left:50%;bottom:26px;transform:translateX(-50%);width:24px;height:38px;border:1.5px solid rgba(255,255,255,.25);border-radius:14px}
+.scrollhint::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:sh 1.8s infinite}
+@keyframes sh{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:120px}#globe{right:auto;left:50%;top:32%;width:150vw;transform:translate(-50%,-50%);opacity:.5}.chip.a{left:-14%}.chip.b{right:-12%}.scrollhint{display:none}}
+@media(max-width:480px){.chip.a{left:-6%;top:8%}.chip.b{right:-6%}}
 </style>
-<section class="band hero" id="start"><div class="wrap">
-  <div>
-    <div class="pill"><b></b>Freie Kapazitäten für neue Projekte</div>
-    <h1>Werbevideos, die <span>verkaufen</span>. Persönlich betreut.</h1>
-    <p class="lead">Flowaro produziert KI-gestützte Kurzvideos für Reels, TikTok und YouTube Shorts. Du bekommst einen festen Ansprechpartner, ehrliche Beratung und Videos, die nach deiner Marke aussehen, ohne teuren Dreh.</p>
-    <div class="cta"><a class="btn fill" href="#kontakt">Kostenloses Erstgespräch</a><a class="btn" href="#arbeiten">Arbeiten ansehen</a></div>
-    <div class="facts"><div><strong>3–7 Werktage</strong>bis zum fertigen Video</div><div><strong>Echte Stimmen</strong>statt Computerstimme</div><div><strong>Antwort in 24 h</strong>auf jede Anfrage</div></div>
+<section class="hero" id="start">
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="pill rv"><b></b>Freie Kapazitäten für neue Projekte</div>
+      <h1 class="split" aria-label="Werbevideos, die im Feed nicht untergehen.">Werbevideos, die im Feed nicht <span class="gt">untergehen.</span></h1>
+      <p class="lead rv" style="--d:.5s">Wir produzieren KI-gestützte Kurzvideos für <span class="rot" aria-hidden="true"><span class="on">Instagram Reels</span><span>TikTok</span><span>YouTube Shorts</span><span>Meta Ads</span></span><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Reels, TikTok, YouTube Shorts und Meta Ads</span>. Persönlich betreut, ohne teuren Dreh, fertig in wenigen Tagen.</p>
+      <div class="cta rv" style="--d:.65s"><a class="btn fill mag" href="#kontakt">Kostenloses Erstgespräch <span class="ar">→</span></a><a class="btn mag" href="#arbeiten">Arbeiten ansehen</a></div>
+    </div>
+    <div class="rv" style="--d:.3s;position:relative;justify-self:center">
+      <div class="phone" id="phone"><video src="videos/solva.mp4" poster="videos/solva.jpg" autoplay muted loop playsinline preload="metadata" aria-label="SOLVA Werbevideo, Beispiel"></video></div>
+      <div class="chip a"><i>1s</i><div><strong>Hook sitzt sofort</strong><small>gebaut für den Feed</small></div></div>
+      <div class="chip b"><i>9:16</i><div><strong>Fertig zum Posten</strong><small>mit Untertiteln</small></div></div>
+    </div>
   </div>
-  <div class="stage" aria-hidden="true">
-    <div class="ph l"><img src="videos/solva.jpg" alt=""></div>
-    <div class="ph r"><img src="videos/flammhof.jpg" alt=""></div>
-    <div class="ph main"><video src="videos/glow-serum.mp4" poster="videos/glow-serum.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
-    <div class="tag a"><i>✓</i><div><strong>Hook in der 1. Sekunde</strong><br><span class="note">gebaut für den Feed</span></div></div>
-    <div class="tag b"><i>9:16</i><div><strong>Fertig zum Posten</strong><br><span class="note">mit Untertiteln</span></div></div>
-  </div>
-</div></section>
+  <div class="scrollhint" aria-hidden="true"></div>
+</section>
 
 <style>
-.tag i{width:auto;min-width:30px;padding:0 6px;font-size:12px}
-.port{background:var(--dk);color:#f2f1f5}
-.port .lead{color:#a9a8b4}
-.phead{display:flex;gap:20px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:34px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.vc{position:relative;border-radius:22px;overflow:hidden;background:#1b1b22;aspect-ratio:9/16;cursor:pointer;border:0;padding:0;color:#fff;text-align:left;font:inherit}
-.vc img,.vc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vc .meta{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 16px;background:linear-gradient(transparent,rgba(0,0,0,.78));display:flex;align-items:end;justify-content:space-between;gap:10px}
-.vc .meta strong{display:block;font-size:16px}.vc .meta span{font-size:13px;opacity:.8}
-.vc .pl{width:46px;height:46px;flex:none;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .2s}
-.vc .pl::after{content:"";border-left:13px solid #0f0f14;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
-.vc:hover .pl{transform:scale(1.08)}
-.vc.top::before{content:"Top-Projekt";position:absolute;z-index:2;top:14px;left:14px;background:var(--co);color:#fff;font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:999px}
-.vc.on .meta,.vc.on::before{display:none}
-@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:420px){.grid{gap:10px}.vc .pl{width:38px;height:38px}}
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:26px 0;background:var(--bg2);position:relative;z-index:2}
+.mq .t{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .t{animation-play-state:paused}
+.mq span{font:900 clamp(30px,4.4vw,58px)/1 var(--disp);font-stretch:125%;letter-spacing:-.03em;padding-right:.6em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.35);display:flex;align-items:center;gap:.6em}
+.mq span:nth-child(odd){color:var(--ink);-webkit-text-stroke:0}
+.mq span::after{content:"";width:.32em;height:.32em;border-radius:50%;background:var(--co)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="t" id="mqt"></div></div>
+
+<style>
+.port .head{display:flex;gap:24px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:50px}
+.port .head h2{margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;perspective:1400px}
+.vc{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:var(--card);cursor:pointer;border:0;padding:0;color:#fff;text-align:left;font:inherit;transform-style:preserve-3d;transform:rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.vc:nth-child(even){margin-top:60px}
+.vc:hover{box-shadow:0 40px 80px -30px rgba(255,90,60,.4)}
+.vc img,.vc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.vc:hover img{transform:scale(1.06)}
+.vc video{opacity:0}.vc.pv video{opacity:1}
+.vc::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(400px circle at var(--lx,50%) var(--ly,0%),rgba(255,255,255,.18),transparent 45%);opacity:0;transition:opacity .4s}
+.vc:hover::after{opacity:1}
+.vc .meta{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;align-items:end;justify-content:space-between;gap:10px;z-index:2}
+.vc .meta strong{display:block;font:800 19px/1.1 var(--disp);font-stretch:112%;letter-spacing:-.02em}.vc .meta span{font-size:13px;opacity:.75}
+.vc .pl{width:48px;height:48px;flex:none;border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;transition:transform .3s,background .3s}
+.vc .pl::after{content:"";border-left:12px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.vc:hover .pl{transform:scale(1.1);background:var(--co);border-color:var(--co)}
+.vc .tg{position:absolute;z-index:2;top:14px;left:14px;font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15)}
+.vc .tg.hot{background:var(--co);border-color:var(--co)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.vc:nth-child(even){margin-top:40px}}
+@media(max-width:520px){.vc{border-radius:20px}.vc .meta{padding:50px 12px 12px}.vc .meta strong{font-size:16px}.vc .meta span{font-size:12px}.vc .pl{width:36px;height:36px}.vc .pl::after{border-left-width:9px;border-top-width:5px;border-bottom-width:5px}.vc .tg{top:10px;left:10px;font-size:11px}}
+.lb{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:rgba(5,5,7,.88);backdrop-filter:blur(16px);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;padding:20px}
+.lb.on{opacity:1;visibility:visible}
+.lb video{max-height:86vh;max-width:100%;aspect-ratio:9/16;border-radius:24px;background:#000;transform:scale(.92);transition:transform .45s cubic-bezier(.2,.8,.2,1);box-shadow:0 40px 120px -20px rgba(255,90,60,.35)}
+.lb.on video{transform:none}
+.lb button{position:absolute;top:20px;right:20px;width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.08);color:#fff;font-size:22px;cursor:pointer}
 </style>
 <section class="band port" id="arbeiten"><div class="wrap">
-  <div class="phead"><div><h2>Ausgewählte Arbeiten</h2><p class="lead" style="margin:0">Tippen zum Abspielen, mit Ton.</p></div><a class="btn" href="#kontakt" style="background:transparent;color:#fff;border-color:#3a3a44">So eins will ich auch</a></div>
+  <div class="head"><div><div class="eyebrow rv">Arbeiten</div><h2 class="split">Videos, die man <span class="gt">zu Ende</span> schaut.</h2></div><p class="lead rv" style="margin:0;max-width:34ch">Hover für Vorschau, klicken für das ganze Video mit Ton.</p></div>
   <div class="grid" id="grid"></div>
-  <p class="note" style="color:#8d8c98;margin-top:18px">Beispielproduktionen von Flowaro, komplett mit KI erstellt.</p>
+  <p class="note rv" style="margin-top:28px">Beispielproduktionen von Flowaro, komplett mit KI erstellt.</p>
 </div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video"><button type="button" aria-label="Schließen">✕</button><video controls playsinline></video></div>
 
 <style>
-.why{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.card{background:var(--soft);border:1px solid var(--line);border-radius:22px;padding:24px}
-.card p{color:var(--mut);margin:0;font-size:15.5px}
-.ico{width:44px;height:44px;border-radius:13px;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:16px}
-.ico svg{width:22px;height:22px;stroke:var(--co2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-@media(min-width:821px){.stick{position:sticky;top:100px}}
-@media(max-width:820px){.why{grid-template-columns:1fr}}@media(max-width:520px){.cards{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line)}
+.stat{padding:clamp(28px,4vw,48px) clamp(16px,3vw,36px);border-left:1px solid var(--line)}.stat:first-child{border-left:0}
+.stat b{display:block;font:900 clamp(48px,7vw,104px)/.9 var(--disp);font-stretch:125%;letter-spacing:-.05em;margin-bottom:14px}
+.stat>span{color:var(--mut);font-size:15.5px}
+@media(max-width:700px){.stats{grid-template-columns:1fr}.stat{border-left:0;border-top:1px solid var(--line)}.stat:first-child{border-top:0}}
 </style>
-<section class="band" id="warum"><div class="wrap why">
-  <div class="stick"><h2>Agentur-Qualität, ohne Agentur-Distanz.</h2><p class="lead">Bei uns landest du nicht in einem Ticket-System. Du sprichst direkt mit den Leuten, die dein Video machen, und bekommst ehrliches Feedback, was auf Social Media wirklich funktioniert.</p><a class="btn ink" href="#kontakt">Projekt besprechen</a></div>
-  <div class="cards" id="cards"></div>
+<section class="wrap"><div class="stats">
+  <div class="stat rv"><b><span class="gt" data-c="7">0</span></b><span>Werktage bis zum fertigen Video, oft schneller</span></div>
+  <div class="stat rv" style="--d:.1s"><b><span data-c="24">0</span>h</b><span>bis zur persönlichen Antwort auf deine Anfrage</span></div>
+  <div class="stat rv" style="--d:.2s"><b>0&nbsp;€</b><span>für Dreh, Location und Team. Fotos und Logo reichen</span></div>
 </div></section>
 
 <style>
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px;counter-reset:s}
-.step{border-top:2px solid var(--ink);padding-top:18px}
-.step small{display:block;color:var(--co2);font-weight:600;font-size:14px;margin-bottom:6px}
-.step p{color:var(--mut);font-size:15.5px;margin:0}
-@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:56px}
+.bx{position:relative;grid-column:span 2;border-radius:28px;padding:30px;background:var(--card);border:1px solid var(--line);overflow:hidden;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end}
+.bx::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(500px circle at var(--lx,-100px) var(--ly,-100px),rgba(255,90,60,.16),transparent 40%)}
+.bx::after{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;padding:1px;background:radial-gradient(300px circle at var(--lx,-100px) var(--ly,-100px),rgba(255,140,90,.9),transparent 45%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.bx.w{grid-column:span 4}.bx.w h3{font-size:clamp(24px,2.6vw,34px)}
+.bx p{color:var(--mut);margin:0;font-size:15.5px;position:relative}.bx h3{position:relative}
+.bx .ico{position:absolute;top:28px;left:30px;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.bx .ico svg{width:24px;height:24px;stroke:var(--co);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wave{position:absolute;top:30px;right:30px;display:flex;gap:4px;align-items:center;height:60px}
+.wave i{width:4px;border-radius:4px;background:var(--grad);animation:wv 1.2s ease-in-out infinite;animation-delay:calc(var(--n)*-.12s);height:20%}
+@keyframes wv{50%{height:100%}}
+@media(max-width:900px){.bx,.bx.w{grid-column:span 3}}@media(max-width:620px){.bento{grid-template-columns:1fr}.bx,.bx.w{grid-column:auto;min-height:0;padding-top:104px}}
 </style>
-<section class="band" id="ablauf" style="background:var(--soft)"><div class="wrap">
-  <h2>Von der Idee zum fertigen Video</h2>
-  <p class="lead">Klar geregelt, ohne Überraschungen. Du gibst jeden Schritt frei.</p>
-  <div class="steps" id="steps"></div>
+<section class="band" id="warum"><div class="wrap">
+  <div class="eyebrow rv">Warum Flowaro</div>
+  <h2 class="split" style="max-width:15ch">Agentur-Qualität, ohne <span class="gt">Agentur-Distanz.</span></h2>
+  <p class="lead rv">Bei uns landest du nicht in einem Ticket-System. Du sprichst direkt mit den Leuten, die dein Video machen.</p>
+  <div class="bento" id="cards"></div>
 </div></section>
 
 <style>
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px;align-items:stretch}
-.plan{border:1.5px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;background:var(--bg)}
-.plan.hot{border-color:var(--co);box-shadow:0 24px 50px -24px rgba(255,90,60,.45)}
+.flow{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px)}
+.flow .stk{position:sticky;top:130px;align-self:start}
+.tl{position:relative;padding-left:46px}
+.tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl .fill{position:absolute;left:11px;top:8px;width:2px;height:calc(var(--tp,0)*(100% - 16px));background:var(--grad);box-shadow:0 0 18px rgba(255,90,60,.7)}
+.st{position:relative;padding:0 0 64px}.st:last-child{padding-bottom:0}
+.st::before{content:"";position:absolute;left:-41px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid #3a3a42;transition:all .4s}
+.st.on::before{background:var(--co);border-color:var(--co);box-shadow:0 0 0 6px rgba(255,90,60,.18)}
+.st small{display:block;font:800 13px/1 var(--disp);letter-spacing:.12em;color:var(--co);margin-bottom:12px}
+.st h3{font-size:clamp(24px,2.6vw,34px)}
+.st p{color:var(--mut);margin:0}
+@media(max-width:820px){.flow{grid-template-columns:1fr}.flow .stk{position:static}}
+</style>
+<section class="band" id="ablauf" style="background:var(--bg2)"><div class="wrap flow">
+  <div class="stk"><div class="eyebrow rv">Ablauf</div><h2 class="split">Von der Idee zum <span class="gt">fertigen Video.</span></h2><p class="lead rv">Klar geregelt, ohne Überraschungen. Du gibst jeden Schritt frei.</p><a class="btn fill mag rv" href="#kontakt" style="margin-top:14px">Projekt starten <span class="ar">→</span></a></div>
+  <div class="tl" id="tl"><div class="fill"></div></div>
+</div></section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px;align-items:stretch}
+.plan{position:relative;border-radius:30px;padding:34px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.plan:hover{transform:translateY(-6px)}
+.plan.hot{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from var(--a),#ff5a3c,#ffc27a,#2a2a30 40%,#2a2a30 60%,#ff5a3c) border-box;border:1.5px solid transparent;animation:spin 5s linear infinite;box-shadow:0 30px 80px -30px rgba(255,90,60,.5)}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
 .plan .t{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.badge{background:var(--co);color:#fff;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px}
-.plan .d{color:var(--mut);font-size:15px;min-height:3em}
-.price{font-family:"Plus Jakarta Sans";font-weight:800;font-size:24px;margin:6px 0 16px;white-space:nowrap}
-.plan ul{padding:0;margin:0 0 24px;list-style:none;flex:1}.plan li{padding:8px 0 8px 28px;position:relative;font-size:15.5px;border-bottom:1px solid var(--line)}
-.plan li::before{content:"";position:absolute;left:3px;top:15px;width:11px;height:6px;border-left:2px solid var(--co2);border-bottom:2px solid var(--co2);transform:rotate(-45deg)}
+.plan h3{font-size:26px;margin:0}
+.badge{background:var(--grad);color:#fff;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px}
+.plan .d{color:var(--mut);font-size:15px;min-height:3em;margin:12px 0 6px}
+.price{font:800 28px/1.1 var(--disp);font-stretch:112%;margin:6px 0 22px;letter-spacing:-.02em}
+.plan ul{padding:0;margin:0 0 28px;list-style:none;flex:1}.plan li{padding:11px 0 11px 30px;position:relative;font-size:15.5px;border-top:1px solid var(--line)}
+.plan li::before{content:"";position:absolute;left:3px;top:18px;width:11px;height:6px;border-left:2px solid var(--co);border-bottom:2px solid var(--co);transform:rotate(-45deg)}
 @media(max-width:900px){.plans{grid-template-columns:1fr}}
 </style>
 <section class="band" id="pakete"><div class="wrap">
-  <h2>Pakete</h2>
-  <p class="lead">Jedes Angebot passen wir an deine Marke an. Ein Testvideo ist der einfachste Einstieg.</p>
+  <div class="eyebrow rv">Pakete</div>
+  <h2 class="split">Klein starten, <span class="gt">groß wachsen.</span></h2>
+  <p class="lead rv">Jedes Angebot passen wir an deine Marke an. Ein Testvideo ist der einfachste Einstieg.</p>
   <div class="plans" id="plans"></div>
 </div></section>
 
 <style>
-.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
-.me{background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start}
-.av{width:84px;height:84px;border-radius:50%;background:var(--co);color:#fff;display:grid;place-items:center;font-family:"Plus Jakarta Sans";font-weight:800;font-size:28px}
-.av.b{background:var(--ink);color:var(--bg)}
-.me h3{font-size:22px;margin-bottom:2px}.me .role{font-weight:600;color:var(--co2);margin:0 0 14px}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:50px}
+.me{position:relative;border-radius:30px;padding:clamp(24px,3vw,38px);background:var(--card);border:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;overflow:hidden}
+.av{width:88px;height:88px;border-radius:24px;background:var(--grad);color:#fff;display:grid;place-items:center;font:900 30px/1 var(--disp);font-stretch:125%}
+.av.b{background:linear-gradient(135deg,#f4f3f0,#9b9aa3);color:#0b0b0d}
+.me h3{font-size:26px;margin-bottom:4px}.me .role{color:var(--co);font-weight:600;margin:0 0 18px}
 .reach{display:grid;gap:8px}
-.reach a{display:flex;gap:10px;align-items:center;text-decoration:none;font-weight:600;padding:10px 14px;border-radius:14px;background:var(--bg);border:1px solid var(--line);min-height:46px;font-size:15px}
-.reach svg{width:20px;height:20px;stroke:var(--co2);fill:none;stroke-width:2;flex:none}
-@media(max-width:860px){.team{grid-template-columns:1fr}}@media(max-width:420px){.me{grid-template-columns:1fr}}
+.reach a{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:500;padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.03);border:1px solid var(--line);min-height:48px;font-size:15px;transition:background .25s,border-color .25s,transform .25s}
+.reach a:hover{background:rgba(255,90,60,.1);border-color:rgba(255,90,60,.4);transform:translateX(4px)}
+.reach svg{width:20px;height:20px;stroke:var(--co);fill:none;stroke-width:2;flex:none}
+@media(max-width:860px){.team{grid-template-columns:1fr}}@media(max-width:440px){.me{grid-template-columns:1fr}}
 </style>
-<section class="band" id="team" style="padding-bottom:0"><div class="wrap">
-  <h2>Die Köpfe hinter Flowaro</h2>
-  <p class="lead">Wir sind zu zweit und begleiten jedes Projekt persönlich, vom ersten Gespräch bis zum fertigen Video. Schreib uns einfach, auch wenn du erst eine Idee hast.</p>
+<section class="band" id="team" style="padding-top:0"><div class="wrap">
+  <div class="eyebrow rv">Team</div>
+  <h2 class="split">Die Köpfe hinter <span class="gt">Flowaro.</span></h2>
+  <p class="lead rv">Wir sind zu zweit und begleiten jedes Projekt persönlich, vom ersten Gespräch bis zum fertigen Video. Schreib uns einfach, auch wenn du erst eine Idee hast.</p>
   <div class="team" id="team-list"></div>
 </div></section>
 
 <style>
-.faqw{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px)}
+.faqw{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(30px,6vw,90px)}
 details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:600;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;font-size:17px}
+summary{cursor:pointer;font:700 clamp(17px,1.6vw,20px)/1.3 var(--disp);letter-spacing:-.01em;padding:24px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;transition:color .2s}
+summary:hover{color:var(--co2)}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:24px;line-height:1;color:var(--co2)}details[open] summary::after{content:"–"}
-details p{color:var(--mut);margin-top:-4px}
+summary::after{content:"";flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:linear-gradient(currentColor,currentColor) center/12px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 12px no-repeat;transition:transform .35s,background-color .35s}
+details[open] summary::after{transform:rotate(135deg);background-color:var(--co);border-color:var(--co)}
+details p{color:var(--mut);margin:-6px 0 24px}
 @media(max-width:820px){.faqw{grid-template-columns:1fr}}
 </style>
-<section class="band" id="faq"><div class="wrap faqw">
-  <div><h2>Häufige Fragen</h2><p class="lead">Deine Frage ist nicht dabei? Schreib uns, wir antworten innerhalb von 24 Stunden.</p></div>
-  <div id="faqs"></div>
+<section class="band" id="faq" style="background:var(--bg2)"><div class="wrap faqw">
+  <div><div class="eyebrow rv">FAQ</div><h2 class="split">Häufige <span class="gt">Fragen.</span></h2><p class="lead rv">Deine Frage ist nicht dabei? Schreib uns, wir antworten innerhalb von 24 Stunden.</p></div>
+  <div id="faqs" class="rv"></div>
 </div></section>
 
 <style>
-.kt{background:var(--dk);color:#f2f1f5}
-.kt .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
-.kt .lead{color:#a9a8b4}
-.kt ul{padding:0;list-style:none;margin:24px 0 0}.kt li{padding:8px 0 8px 28px;position:relative;color:#d6d5de}
-.kt li::before{content:"";position:absolute;left:3px;top:15px;width:11px;height:6px;border-left:2px solid var(--co);border-bottom:2px solid var(--co);transform:rotate(-45deg)}
-form{background:var(--bg);color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,36px);display:grid;gap:14px}
-label{font-weight:600;font-size:14px;display:grid;gap:6px}
-input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);min-height:48px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.chk input{min-height:0;width:20px;height:20px;margin-top:3px}
-.ok{background:var(--soft);border-radius:14px;padding:14px;display:none}
-@media(max-width:820px){.kt .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+.kt{overflow:hidden}
+.kt::before{content:"";position:absolute;width:900px;height:900px;left:-300px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(255,90,60,.18),transparent 60%);pointer-events:none}
+.kt .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(30px,5vw,70px);align-items:start;position:relative}
+.kt h2{font-size:clamp(40px,6vw,84px)}
+.kt ul{padding:0;list-style:none;margin:28px 0 0}.kt li{padding:9px 0 9px 30px;position:relative;color:#d8d7dc}
+.kt li::before{content:"";position:absolute;left:3px;top:16px;width:11px;height:6px;border-left:2px solid var(--co);border-bottom:2px solid var(--co);transform:rotate(-45deg)}
+form{background:rgba(255,255,255,.035);border:1px solid var(--line);backdrop-filter:blur(10px);border-radius:30px;padding:clamp(22px,3vw,38px);display:grid;gap:16px}
+label{font-weight:500;font-size:14px;display:grid;gap:7px;color:#d8d7dc}
+input,textarea,select{font:inherit;font-size:16px;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--ink);min-height:50px;transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus,select:focus{border-color:var(--co);box-shadow:0 0 0 4px rgba(255,90,60,.15);outline:none}
+select option{background:#151518}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--mut)}.chk input{min-height:0;width:20px;height:20px;margin-top:3px;accent-color:var(--co)}
+.ok{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:14px;display:none}
+@media(max-width:860px){.kt .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
 </style>
 <section class="band kt" id="kontakt"><div class="wrap">
   <div>
-    <h2>Lass uns über dein Video sprechen.</h2>
-    <p class="lead">Erzähl uns kurz von deiner Marke. Du bekommst innerhalb von 24 Stunden eine erste Idee und ein unverbindliches Angebot.</p>
-    <ul><li>Kostenlos und unverbindlich</li><li>Persönliche Antwort, kein Standardtext</li><li>Auf Wunsch kurzer Videocall</li></ul>
+    <div class="eyebrow rv">Kontakt</div>
+    <h2 class="split">Lass uns über dein <span class="gt">Video</span> sprechen.</h2>
+    <p class="lead rv">Erzähl uns kurz von deiner Marke. Du bekommst innerhalb von 24 Stunden eine erste Idee und ein unverbindliches Angebot.</p>
+    <ul class="rv"><li>Kostenlos und unverbindlich</li><li>Persönliche Antwort, kein Standardtext</li><li>Auf Wunsch kurzer Videocall</li></ul>
   </div>
-  <form id="f" novalidate>
+  <form id="f" novalidate class="rv" style="--d:.15s">
     <div class="row2"><label>Name<input id="n" required autocomplete="name"></label><label>Firma / Marke<input id="c" autocomplete="organization"></label></div>
     <label>E-Mail<input id="e" type="email" required autocomplete="email"></label>
     <label>Paket<select id="p"><option>Noch unsicher</option><option>Test-Video</option><option>Starter</option><option>Growth</option></select></label>
     <label>Worum geht es?<textarea id="m" rows="4" required placeholder="Produkt, Ziel, Plattform, Zeitrahmen"></textarea></label>
     <label class="chk"><input type="checkbox" id="dp" required><span>Ich habe die <a href="#datenschutz">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden.</span></label>
     <input type="text" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;min-height:0;padding:0;border:0">
-    <button class="btn fill" type="submit" id="sb">Anfrage senden</button>
+    <button class="btn fill" type="submit" id="sb">Anfrage senden <span class="ar">→</span></button>
     <div class="ok" id="ok" role="status"></div>
   </form>
 </div></section>
 </main>
-
 <style>
-.legal{display:none;max-width:860px;margin:0 auto}
-.legal h1{font-size:clamp(30px,4vw,44px)}.legal h2{font-size:21px;margin-top:1.6em}
-.legal p,.legal li{max-width:none}.legal ul{padding-left:20px}
+.legal{display:none;max-width:860px;margin:0 auto;padding:150px max(5vw,18px) 90px}
+.legal h1{font-size:clamp(34px,5vw,58px)}.legal h2{font-size:22px;margin-top:1.8em;font-stretch:100%;letter-spacing:-.01em}
+.legal p,.legal li{max-width:none;color:#cfcdd4}.legal ul{padding-left:20px}
 .miss{background:#fff1a8;color:#14121f;padding:1px 6px;border-radius:4px;font-weight:600}
-.back{margin-bottom:20px}
+.back{margin-bottom:28px}
 body.lg #home{display:none}body.lg .legal.on{display:block}
 </style>
-<section class="band legal" id="impressum">
+<section class="legal" id="impressum">
   <a class="btn back" href="#start">← Zur Startseite</a>
   <h1>Impressum</h1>
   <p>Informationen gemäß § 5 E-Commerce-Gesetz (ECG), § 14 Unternehmensgesetzbuch und Offenlegung gemäß § 25 Mediengesetz.</p>
@@ -272,7 +361,7 @@ body.lg #home{display:none}body.lg .legal.on{display:block}
   <p>Unsere Videos werden mithilfe von Künstlicher Intelligenz (u. a. Bild-, Video- und Sprachgenerierung) erstellt. KI-generierte Inhalte werden entsprechend gekennzeichnet.</p>
 </section>
 
-<section class="band legal" id="datenschutz">
+<section class="legal" id="datenschutz">
   <a class="btn back" href="#start">← Zur Startseite</a>
   <h1>Datenschutzerklärung</h1>
   <p>Der Schutz deiner Daten ist uns wichtig. Wir verarbeiten personenbezogene Daten ausschließlich auf Grundlage der Datenschutz-Grundverordnung (DSGVO) und des österreichischen Datenschutzgesetzes (DSG).</p>
@@ -293,7 +382,7 @@ body.lg #home{display:none}body.lg .legal.on{display:block}
   <p>Wende dich dafür an info@flowaro.net. Wenn du meinst, dass die Verarbeitung deiner Daten gegen das Datenschutzrecht verstößt, kannst du dich bei der Österreichischen Datenschutzbehörde beschweren: Barichgasse 40–42, 1030 Wien, www.dsb.gv.at.</p>
 </section>
 
-<section class="band legal" id="agb">
+<section class="legal" id="agb">
   <a class="btn back" href="#start">← Zur Startseite</a>
   <h1>Allgemeine Geschäftsbedingungen</h1>
   <p class="note">Vorlage – vor dem Livegang rechtlich prüfen lassen (z. B. Gründerservice der WKO).</p>
@@ -316,36 +405,51 @@ body.lg #home{display:none}body.lg .legal.on{display:block}
 </section>
 
 <style>
-footer{border-top:1px solid var(--line);padding:36px max(5vw,16px)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
-footer a{text-decoration:none;color:var(--mut)}footer a:hover{color:var(--ink)}
-footer .logo{color:var(--ink);margin-right:auto}
+footer{border-top:1px solid var(--line);padding:70px 0 34px;overflow:hidden}
+.fbig{display:block;width:100%;height:auto;opacity:.95;margin:0 0 50px;-webkit-mask:linear-gradient(#000 40%,transparent);mask:linear-gradient(#000 40%,transparent)}
+footer .row{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+footer a{text-decoration:none;color:var(--mut);transition:color .2s}footer a:hover{color:var(--ink)}
+footer .row .note{margin-left:auto}
 </style>
 <footer><div class="wrap">
-  <a class="logo" href="#start"><i></i>flowaro</a>
-  <a href="https://www.instagram.com/">Instagram</a><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="#agb">AGB</a>
-  <span class="note">© <span id="yr"></span> Flowaro</span>
+  <img class="fbig rv" src="logo.svg" alt="" aria-hidden="true" width="2830" height="752">
+  <div class="row">
+    <a href="https://www.instagram.com/">Instagram</a><a href="mailto:info@flowaro.net">info@flowaro.net</a><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="#agb">AGB</a>
+    <span class="note">© <span id="yr"></span> Flowaro</span>
+  </div>
 </div></footer>
 
 <script>
 {
-const vids=[
- {t:'Glow Serum',s:'Hautpflege · 16 s',f:'glow-serum',top:1},
- {t:'Flammhof',s:'Gastronomie · 22 s',f:'flammhof'},
- {t:'Flowaro',s:'Unsere eigene Werbung · 15 s',f:'flowaro'},
- {t:'SOLVA',s:'Getränk · 12 s',f:'solva'}
-];
-const grid=document.getElementById('grid');
-grid.innerHTML=vids.map((v,i)=>`<button type="button" class="vc${v.top?' top':''}" data-i="${i}" aria-label="${v.t} abspielen"><img src="videos/${v.f}.jpg" alt="" loading="lazy"><div class="meta"><div><strong>${v.t}</strong><span>${v.s}</span></div><span class="pl"></span></div></button>`).join('');
-grid.addEventListener('click',e=>{const b=e.target.closest('.vc');if(!b||b.classList.contains('on'))return;
- grid.querySelectorAll('.vc.on video').forEach(x=>x.pause());
- const v=vids[b.dataset.i];const el=document.createElement('video');el.src=`videos/${v.f}.mp4`;el.poster=`videos/${v.f}.jpg`;el.controls=true;el.playsInline=true;el.autoplay=true;
- b.classList.add('on');b.appendChild(el);el.play().catch(()=>{});});
-grid.addEventListener('play',e=>{grid.querySelectorAll('video').forEach(x=>{if(x!==e.target)x.pause()})},true);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches, FINE=matchMedia('(pointer:fine)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
-const ppl=[{n:'Lukas Gehring',i:'LG',t:'4367763691283',d:'+43 677 636 912 83'},{n:'Noah Erkenger',i:'NE',t:'4368184460602',d:'+43 681 844 606 02',b:1}];
-const sv={wa:'<svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>',tel:'<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',mail:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'};
-document.getElementById('team-list').innerHTML=ppl.map(p=>`<div class="me"><div class="av${p.b?' b':''}" aria-hidden="true">${p.i}</div><div><h3>${p.n}</h3><p class="role">Mitgründer</p><div class="reach"><a href="https://wa.me/${p.t}">${sv.wa}WhatsApp schreiben</a><a href="tel:+${p.t}">${sv.tel}${p.d}</a><a href="mailto:info@flowaro.net">${sv.mail}info@flowaro.net</a></div></div></div>`).join('');
+/* ---- content ---- */
+const vids=[
+ {t:'SOLVA',s:'Getränk · 12 s',f:'solva',tag:'Neu',hot:1},
+ {t:'Glow Serum',s:'Hautpflege · 16 s',f:'glow-serum',tag:'Top-Projekt'},
+ {t:'Flammhof',s:'Gastronomie · 22 s',f:'flammhof'},
+ {t:'Flowaro',s:'Unsere eigene Werbung · 15 s',f:'flowaro'}
+];
+const grid=$('#grid');
+grid.innerHTML=vids.map((v,i)=>`<button type="button" class="vc rv" style="--d:${i*.08}s" data-i="${i}" aria-label="${v.t} abspielen"><img src="videos/${v.f}.jpg" alt="" loading="lazy">${v.tag?`<span class="tg${v.hot?' hot':''}">${v.tag}</span>`:''}<div class="meta"><div><strong>${v.t}</strong><span>${v.s}</span></div><span class="pl"></span></div></button>`).join('');
+const lb=$('#lb'),lbv=lb.querySelector('video');
+const closeLb=()=>{lb.classList.remove('on');lbv.pause()};
+grid.addEventListener('click',e=>{const b=e.target.closest('.vc');if(!b)return;const v=vids[b.dataset.i];
+ lbv.src=`videos/${v.f}.mp4`;lbv.poster=`videos/${v.f}.jpg`;lb.classList.add('on');lbv.play().catch(()=>{});lb.querySelector('button').focus()});
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('button'))closeLb()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();nav.classList.remove('o')}});
+$$('.vc').forEach(c=>{
+ let pv;
+ c.addEventListener('pointerenter',()=>{if(!FINE||RM)return;if(!pv){pv=document.createElement('video');pv.muted=true;pv.loop=true;pv.playsInline=true;pv.src=`videos/${vids[c.dataset.i].f}.mp4`;c.insertBefore(pv,c.children[1])}
+  pv.play().then(()=>c.classList.add('pv')).catch(()=>{})});
+ c.addEventListener('pointerleave',()=>{c.classList.remove('pv');pv&&pv.pause();c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')});
+ c.addEventListener('pointermove',e=>{if(!FINE||RM)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  c.style.setProperty('--ry',(x-.5)*14+'deg');c.style.setProperty('--rx',(.5-y)*14+'deg');c.style.setProperty('--lx',x*100+'%');c.style.setProperty('--ly',y*100+'%')});
+});
+
+const mq=['Instagram Reels','TikTok','YouTube Shorts','Meta Ads','Produktvideos','Echte Stimmen','Hochformat 9:16'];
+$('#mqt').innerHTML=[...mq,...mq].map(x=>`<span>${x}</span>`).join('');
 
 const ic={
  phone:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
@@ -355,54 +459,128 @@ const ic={
  bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
  layers:'<path d="M12 3 2 8l10 5 10-5z"/><path d="m2 13 10 5 10-5"/>'};
 const why=[
- ['user','Ein fester Ansprechpartner','Du hast immer dieselbe Person am Telefon, die dein Projekt und deine Marke kennt.'],
- ['pen','Skript, das verkauft','Wir schreiben Hook und Text so, dass deine Zielgruppe stehen bleibt und handelt.'],
- ['mic','Echte Sprecherstimmen','Natürliche, professionelle Stimmen auf Deutsch und Englisch statt Roboterklang.'],
+ ['user','Ein fester Ansprechpartner','Du hast immer dieselbe Person am Telefon, die dein Projekt und deine Marke kennt.',1],
+ ['pen','Skript, das verkauft','Hook und Text so geschrieben, dass deine Zielgruppe stehen bleibt und handelt.'],
+ ['mic','Echte Sprecherstimmen','Natürliche, professionelle Stimmen auf Deutsch und Englisch statt Roboterklang.',0,1],
  ['bolt','Schnell und ohne Dreh','Keine Location, kein Team, kein Drehtag. Produktfotos und Logo reichen meistens.'],
  ['phone','Gemacht fürs Handy','Hochformat, Untertitel und Tempo für Reels, TikTok und YouTube Shorts.'],
- ['layers','Varianten zum Testen','Mehrere Hooks pro Video, damit du siehst, was bei deiner Zielgruppe am besten läuft.']];
-document.getElementById('cards').innerHTML=why.map(w=>`<div class="card"><div class="ico"><svg viewBox="0 0 24 24">${ic[w[0]]}</svg></div><h3>${w[1]}</h3><p>${w[2]}</p></div>`).join('');
+ ['layers','Varianten zum Testen','Mehrere Hooks pro Video, damit du siehst, was bei deiner Zielgruppe am besten läuft.',1]];
+$('#cards').innerHTML=why.map((w,i)=>`<div class="bx rv${w[3]?' w':''}" style="--d:${(i%3)*.08}s"><div class="ico"><svg viewBox="0 0 24 24">${ic[w[0]]}</svg></div>${w[4]?`<div class="wave" aria-hidden="true">${Array.from({length:14},(_,n)=>`<i style="--n:${n}"></i>`).join('')}</div>`:''}<h3>${w[1]}</h3><p>${w[2]}</p></div>`).join('');
+$$('.bx').forEach(b=>b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--lx',e.clientX-r.left+'px');b.style.setProperty('--ly',e.clientY-r.top+'px')}));
 
-const steps=[['Erstgespräch','15 Minuten per Telefon oder Call: Produkt, Zielgruppe, Ziel.'],['Konzept und Skript','Du bekommst Idee, Hook und Sprechertext zur Freigabe.'],['Produktion','Visuals, Stimme, Musik und Untertitel entstehen bei uns.'],['Feedback und Lieferung','Korrekturrunde, dann alle Dateien fertig zum Posten.']];
-document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div class="step"><small>Schritt ${i+1}</small><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+const steps=[['Erstgespräch','15 Minuten per Telefon oder Call: Produkt, Zielgruppe, Ziel. Danach wissen wir, was dein Video leisten muss.'],['Konzept und Skript','Du bekommst Idee, Hook und Sprechertext zur Freigabe, bevor produziert wird.'],['Produktion','Visuals, Stimme, Musik und Untertitel entstehen bei uns, abgestimmt auf deine Marke.'],['Feedback und Lieferung','Korrekturrunde, dann alle Dateien fertig zum Posten in den Formaten, die du brauchst.']];
+$('#tl').insertAdjacentHTML('beforeend',steps.map((s,i)=>`<div class="st rv"><small>SCHRITT 0${i+1}</small><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join(''));
 
 const plans=[
  {n:'Test-Video',d:'Zum Kennenlernen: ein Video, volles Ergebnis.',f:['1 Werbe-Short bis 30 s','Skript und Hook','Echte Sprecherstimme','1 Korrekturrunde']},
  {n:'Starter',d:'Für Marken, die regelmäßig sichtbar sein wollen.',hot:1,f:['3 Werbe-Shorts','2 Hook-Varianten pro Video','Untertitel und Musik','2 Korrekturrunden','Lieferung in 9:16 und 1:1']},
  {n:'Growth',d:'Laufender Content mit fester Betreuung.',f:['8 Videos pro Monat','Content-Planung','Varianten zum Testen','Priorisierte Lieferung','Monatliches Auswertungsgespräch']}];
-document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan${p.hot?' hot':''}"><div class="t"><h3 style="margin:0">${p.n}</h3>${p.hot?'<span class="badge">Beliebt</span>':''}</div><p class="d">${p.d}</p><div class="price">Preis auf Anfrage</div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${p.hot?' fill':''}" href="#kontakt" data-p="${p.n}">Anfragen</a></div>`).join('');
-document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('p').value=a.dataset.p}));
+$('#plans').innerHTML=plans.map((p,i)=>`<div class="plan rv${p.hot?' hot':''}" style="--d:${i*.1}s"><div class="t"><h3>${p.n}</h3>${p.hot?'<span class="badge">Beliebt</span>':''}</div><p class="d">${p.d}</p><div class="price">Preis auf Anfrage</div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${p.hot?' fill':''} mag" href="#kontakt" data-p="${p.n}">Anfragen <span class="ar">→</span></a></div>`).join('');
+$$('[data-p]').forEach(a=>a.addEventListener('click',()=>{$('#p').value=a.dataset.p}));
+
+const ppl=[{n:'Lukas Gehring',i:'LG',t:'4367763691283',d:'+43 677 636 912 83'},{n:'Noah Erkenger',i:'NE',t:'4368184460602',d:'+43 681 844 606 02',b:1}];
+const sv={wa:'<svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>',tel:'<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',mail:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'};
+$('#team-list').innerHTML=ppl.map((p,i)=>`<div class="me rv" style="--d:${i*.1}s"><div class="av${p.b?' b':''}" aria-hidden="true">${p.i}</div><div><h3>${p.n}</h3><p class="role">Mitgründer</p><div class="reach"><a href="https://wa.me/${p.t}">${sv.wa}WhatsApp schreiben</a><a href="tel:+${p.t}">${sv.tel}${p.d}</a><a href="mailto:info@flowaro.net">${sv.mail}info@flowaro.net</a></div></div></div>`).join('');
 
 const faqs=[
  ['Wie schnell bekomme ich mein Video?','In der Regel innerhalb von 3 bis 7 Werktagen nach Freigabe des Skripts, je nach Umfang.'],
  ['Brauche ich eigenes Videomaterial?','Nein. Produktfotos und dein Logo reichen meistens. Vorhandenes Material bauen wir gerne ein.'],
- ['Sind das Computerstimmen?','Nein, wir verwenden hochwertige, natürlich klingende Sprecherstimmen.'],
  ['Darf ich die Videos überall nutzen?','Ja, nach Bezahlung darfst du sie für deine eigene Werbung auf allen Kanälen verwenden, auch als Anzeige.'],
  ['Werden die Videos als KI gekennzeichnet?','Ja, wo es gesetzlich nötig ist. Transparenz schützt auch deine Marke.'],
  ['Was, wenn mir das Video nicht gefällt?','Korrekturrunden sind in jedem Paket enthalten. Wir passen an, bis es zu deiner Marke passt.']];
-document.getElementById('faqs').innerHTML=faqs.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+$('#faqs').innerHTML=faqs.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 
-const f=document.getElementById('f'),ok=document.getElementById('ok');
+/* ---- form ---- */
+const f=$('#f'),ok=$('#ok');
 const val=id=>document.getElementById(id).value.trim();
 f.addEventListener('submit',e=>{e.preventDefault();
- if(!val('n')||!/^\S+@\S+\.\S+$/.test(val('e'))||!val('m')||!document.getElementById('dp').checked){ok.style.display='block';ok.textContent='Bitte Name, gültige E-Mail, Nachricht ausfüllen und Datenschutz bestätigen.';return}
+ if(!val('n')||!/^\S+@\S+\.\S+$/.test(val('e'))||!val('m')||!$('#dp').checked){ok.style.display='block';ok.textContent='Bitte Name, gültige E-Mail, Nachricht ausfüllen und Datenschutz bestätigen.';return}
  if(val('hp'))return;
  const subj='Anfrage über flowaro – '+(val('c')||val('n'));
  const body=`Name: ${val('n')}\nFirma: ${val('c')}\nE-Mail: ${val('e')}\nPaket: ${val('p')}\n\n${val('m')}`;
- const sb=document.getElementById('sb');sb.disabled=true;sb.textContent='Wird gesendet …';
+ const sb=$('#sb');sb.disabled=true;sb.textContent='Wird gesendet …';
  const msg=(txt,href)=>{ok.style.display='block';ok.innerHTML='';const t=document.createElement('p');t.style.margin=href?'0 0 10px':'0';t.textContent=txt;ok.append(t);
   if(href){const a=document.createElement('a');a.href=href;a.textContent='Per E-Mail-Programm senden';a.className='btn fill';ok.append(a)}};
  fetch('https://formsubmit.co/ajax/info@flowaro.net',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
   body:JSON.stringify({_subject:subj,_template:'table',_captcha:'false',Name:val('n'),Firma:val('c'),email:val('e'),Paket:val('p'),Nachricht:val('m')})})
  .then(r=>r.json()).then(d=>{if(String(d.success)!=='true')throw 0;msg('Danke! Deine Anfrage ist bei uns eingegangen. Wir melden uns innerhalb von 24 Stunden.');f.reset()})
  .catch(()=>msg('Das Senden hat gerade nicht geklappt. Du kannst die Anfrage direkt per E-Mail schicken: info@flowaro.net','mailto:info@flowaro.net?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)))
- .finally(()=>{sb.disabled=false;sb.textContent='Anfrage senden'});
+ .finally(()=>{sb.disabled=false;sb.innerHTML='Anfrage senden <span class="ar">→</span>'});
 });
+
+/* ---- nav ---- */
+const nav=$('.nav'),mb=$('.mb');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('o');mb.setAttribute('aria-expanded',o)});
+$$('#links a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('o');mb.setAttribute('aria-expanded',false)}));
+
+/* ---- split headings ---- */
+$$('.split').forEach(h=>{let i=0;const out=document.createDocumentFragment();
+ const add=(txt,cls)=>txt.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){out.append(' ');return}
+  const o=document.createElement('span');o.className='w';const s=document.createElement('span');if(cls)s.className=cls;s.style.setProperty('--i',i++);s.textContent=w;o.append(s);out.append(o)});
+ [...h.childNodes].forEach(n=>n.nodeType===3?add(n.textContent):add(n.textContent,n.className));
+ if(!h.hasAttribute('aria-label'))h.setAttribute('aria-label',h.textContent.trim());
+ h.textContent='';h.append(out);[...h.children].forEach(c=>c.setAttribute('aria-hidden','true'))});
+
+/* ---- reveal + counters ---- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+ e.target.querySelectorAll('[data-c]').forEach(c=>{const to=+c.dataset.c,t0=performance.now();const tick=t=>{const k=Math.min(1,(t-t0)/1400);c.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick)};RM?c.textContent=to:requestAnimationFrame(tick)})}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('.rv,.split').forEach(el=>io.observe(el));
+
+/* ---- rotating word ---- */
+const rs=$$('.rot span');let ri=0;
+if(!RM)setInterval(()=>{rs[ri].classList.remove('on');rs[ri].classList.add('out');const p=rs[ri];setTimeout(()=>p.classList.remove('out'),800);ri=(ri+1)%rs.length;rs[ri].classList.add('on')},2400);
+
+/* ---- scroll: progress, nav, timeline ---- */
+const bar=$('.bar'),tl=$('#tl'),sts=$$('.st');
+const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty('--p',h>0?y/h:0);nav.classList.toggle('s',y>30);
+ const r=tl.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));tl.style.setProperty('--tp',k);
+ sts.forEach(s=>s.classList.toggle('on',s.getBoundingClientRect().top<innerHeight*.6))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---- pointer: glow, magnetic, phone tilt ---- */
+const glow=$('.glow'),phone=$('#phone');
+if(FINE&&!RM){
+ addEventListener('pointermove',e=>{glow.style.setProperty('--mx',e.clientX+'px');glow.style.setProperty('--my',e.clientY+'px');
+  const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;phone.style.setProperty('--ry',(-10+x*16)+'deg');phone.style.setProperty('--rx',(4-y*10)+'deg');G.mx=x;G.my=y});
+ $$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',(e.clientX-r.left-r.width/2)*.25+'px');b.style.setProperty('--y',(e.clientY-r.top-r.height/2)*.35+'px')});
+  b.addEventListener('pointerleave',()=>{b.style.setProperty('--x','0px');b.style.setProperty('--y','0px')})});
+}else glow.style.display='none';
+
+/* ---- network globe (logo motif) ---- */
+var G={mx:0,my:0};
+const cv=$('#globe'),cx=cv.getContext('2d');let W=0,D=1;
+const N=innerWidth<700?150:260,P=[];const ga=Math.PI*(3-Math.sqrt(5));
+for(let i=0;i<N;i++){const y=1-(i/(N-1))*2,r=Math.sqrt(1-y*y),t=ga*i;P.push([Math.cos(t)*r,y,Math.sin(t)*r])}
+const E=[];for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){const a=P[i],b=P[j],d=(a[0]-b[0])**2+(a[1]-b[1])**2+(a[2]-b[2])**2;if(d<(N<200?.09:.055))E.push([i,j])}
+const HOT=new Set(Array.from({length:14},()=>Math.floor(Math.random()*N)));
+const pulses=[];
+const size=()=>{D=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;cv.width=W*D;cv.height=W*D};size();addEventListener('resize',size);
+let rot=0,tx=0,ty=0,vis=true;
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+const draw=t=>{
+ if(vis){
+ rot+=RM?0:.0018;tx+=(G.my*.5-tx)*.05;ty+=(G.mx*.8-ty)*.05;
+ const R=W*.40,c=W/2,ay=rot+ty,ax=-.35+tx,cy=Math.cos(ay),sy=Math.sin(ay),cxx=Math.cos(ax),sx=Math.sin(ax);
+ const S=P.map(p=>{let x=p[0]*cy-p[2]*sy,z=p[0]*sy+p[2]*cy,y=p[1];const y2=y*cxx-z*sx;z=y*sx+z*cxx;return[c+x*R,c+y2*R,z]});
+ cx.setTransform(D,0,0,D,0,0);cx.clearRect(0,0,W,W);
+ const g=cx.createRadialGradient(c,c,R*.2,c,c,R*1.25);g.addColorStop(0,'rgba(255,90,60,.10)');g.addColorStop(1,'rgba(255,90,60,0)');cx.fillStyle=g;cx.fillRect(0,0,W,W);
+ cx.lineWidth=1;
+ for(const [i,j] of E){const a=S[i],b=S[j],z=(a[2]+b[2])/2,al=z>0?.05+z*.30:.04+(1+z)*.03;cx.strokeStyle=`rgba(255,255,255,${al})`;cx.beginPath();cx.moveTo(a[0],a[1]);cx.lineTo(b[0],b[1]);cx.stroke()}
+ if(!RM&&Math.random()<.12&&pulses.length<26){const e=E[Math.floor(Math.random()*E.length)];pulses.push({e,k:0,s:.012+Math.random()*.02})}
+ for(let n=pulses.length-1;n>=0;n--){const p=pulses[n];p.k+=p.s;if(p.k>=1){pulses.splice(n,1);continue}const a=S[p.e[0]],b=S[p.e[1]];if(a[2]<-.2)continue;const x=a[0]+(b[0]-a[0])*p.k,y=a[1]+(b[1]-a[1])*p.k;
+  cx.fillStyle='rgba(255,160,110,.95)';cx.shadowColor='#ff5a3c';cx.shadowBlur=12;cx.beginPath();cx.arc(x,y,2,0,7);cx.fill();cx.shadowBlur=0}
+ S.forEach((s,i)=>{const z=s[2],h=HOT.has(i);if(z<-.6&&!h)return;const r=(h?3.2:1.3)*(.7+.5*(z+1)/2);
+  if(h){const pu=1+.5*Math.sin(t/400+i);cx.fillStyle=`rgba(255,90,60,${.15*(z+1)})`;cx.beginPath();cx.arc(s[0],s[1],r*3.2*pu,0,7);cx.fill();cx.fillStyle=`rgba(255,120,80,${.45+.5*(z+1)/2})`}
+  else cx.fillStyle=`rgba(255,255,255,${.15+.6*(z+1)/2})`;
+  cx.beginPath();cx.arc(s[0],s[1],r,0,7);cx.fill()});
+ }
+ requestAnimationFrame(draw)};
+requestAnimationFrame(draw);
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 const legal=['impressum','datenschutz','agb'];
 const route=()=>{const h=location.hash.slice(1);const isL=legal.includes(h);document.body.classList.toggle('lg',isL);
- document.querySelectorAll('.legal').forEach(s=>s.classList.toggle('on',s.id===h));if(isL)window.scrollTo(0,0)};
+ document.querySelectorAll('.legal').forEach(s=>s.classList.toggle('on',s.id===h));if(isL)window.scrollTo(0,0);onScroll()};
 window.addEventListener('hashchange',route);route();
 }
 </script>
