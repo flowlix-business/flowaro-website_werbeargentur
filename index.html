@@ -197,7 +197,7 @@ main,footer,nav,.legal{position:relative;z-index:1}
 </style>
 <nav class="nav" aria-label="Hauptnavigation"><div class="in">
   <a class="logo" href="#start" aria-label="Flowaro Startseite"><img src="logo.svg" alt="flowaro" width="107" height="28"></a>
-  <div class="links" id="links"><a href="#leistungen">Leistungen</a><a href="#arbeiten">Arbeiten</a><a href="#warum">Warum wir</a><a href="#ablauf">Ablauf</a><a href="#pakete">Pakete</a><a href="#team">Team</a><a href="#faq">FAQ</a></div>
+  <div class="links" id="links"><a href="#leistungen">Leistungen</a><a href="#arbeiten">Arbeiten</a><a href="#warum">Warum wir</a><a href="#ablauf">Ablauf</a><a href="#team">Team</a><a href="#faq">FAQ</a></div>
   <a class="btn fill mag" href="#kontakt">Erstgespräch</a>
   <button class="mb" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="links"><i></i></button>
 </div></nav>
@@ -260,34 +260,27 @@ main,footer,nav,.legal{position:relative;z-index:1}
 <div class="mq" aria-hidden="true"><div class="t" id="mqt"></div></div>
 
 <style>
-.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:56px}
-.sv{position:relative;border-radius:32px;padding:clamp(26px,3.4vw,44px);background:var(--card);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
-.sv::before{content:"";position:absolute;width:420px;height:420px;right:-160px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(255,90,60,.22),transparent 65%);pointer-events:none}
-.sv.alt::before{background:radial-gradient(circle,rgba(255,194,122,.2),transparent 65%)}
-.sv .k{font:800 13px/1 var(--disp);letter-spacing:.12em;color:var(--co);margin-bottom:16px}
-.sv h3{font-size:clamp(28px,3.2vw,44px);letter-spacing:-.035em}
-.sv>p{color:var(--mut)}
-.sv ul{list-style:none;padding:0;margin:10px 0 28px;flex:1}
-.sv li{padding:12px 0 12px 30px;position:relative;border-top:1px solid var(--line)}
-.sv li::before{content:"";position:absolute;left:3px;top:19px;width:11px;height:6px;border-left:2px solid var(--co);border-bottom:2px solid var(--co);transform:rotate(-45deg)}
-.sv .btn{align-self:flex-start}
-.plat{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
-.plat span{font-size:13px;font-weight:600;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
-@media(max-width:860px){.svc{grid-template-columns:1fr}}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px;align-items:stretch}
+.plan{position:relative;border-radius:30px;padding:34px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.plan:hover{transform:translateY(-6px)}
+.plan.hot{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from var(--a),#ff5a3c,#ffc27a,#2a2a30 40%,#2a2a30 60%,#ff5a3c) border-box;border:1.5px solid transparent;animation:spin 5s linear infinite;box-shadow:0 30px 80px -30px rgba(255,90,60,.5)}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.plan .t{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.plan h3{font-size:26px;margin:0}
+.badge{background:var(--grad);color:#fff;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px}
+.plan .d{color:var(--mut);font-size:15px;min-height:3em;margin:12px 0 6px}
+.plan .k{font:800 13px/1 var(--disp);letter-spacing:.12em;color:var(--co);margin-bottom:14px}
+.price{font:800 28px/1.1 var(--disp);font-stretch:112%;margin:6px 0 22px;letter-spacing:-.02em}
+.plan ul{padding:0;margin:0 0 28px;list-style:none;flex:1}.plan li{padding:11px 0 11px 30px;position:relative;font-size:15.5px;border-top:1px solid var(--line)}
+.plan li::before{content:"";position:absolute;left:3px;top:18px;width:11px;height:6px;border-left:2px solid var(--co);border-bottom:2px solid var(--co);transform:rotate(-45deg)}
+@media(max-width:900px){.plans{grid-template-columns:1fr}}
 </style>
-<section class="band" id="leistungen" style="padding-bottom:0"><div class="wrap">
+<section class="band" id="leistungen"><div class="wrap">
   <div class="eyebrow rv">Leistungen</div>
-  <h2 class="split" style="max-width:16ch">Ein Video oder dein <span class="gt">ganzer Kanal.</span></h2>
-  <p class="lead rv">Du brauchst nur ein starkes Werbevideo? Oder jemanden, der deinen Social-Media-Auftritt komplett übernimmt? Beides bekommst du bei uns aus einer Hand.</p>
-  <div class="svc">
-    <div class="sv rv"><div class="k">01 · WERBEVIDEOS</div><h3>Werbevideos, die verkaufen</h3><p>Kurze Spots im Hochformat für dein Produkt oder deine Marke, als Anzeige oder organischer Post.</p>
-      <ul><li>Skript und Hook, der in der ersten Sekunde sitzt</li><li>KI-Visuals, echte Sprecherstimme, Musik</li><li>Untertitel und Formate für jede Plattform</li><li>Fertig in 3 bis 7 Werktagen</li></ul>
-      <a class="btn mag" href="#arbeiten">Beispiele ansehen <span class="ar">→</span></a></div>
-    <div class="sv alt rv" style="--d:.1s"><div class="k">02 · SOCIAL MEDIA KOMPLETT</div><h3>Wir bauen deinen Kanal auf</h3>
-      <div class="plat"><span>Instagram</span><span>TikTok</span><span>YouTube</span><span>Facebook</span></div>
-      <ul><li>Profil einrichten: Name, Bio, Profilbild, Highlights, Design</li><li>Strategie, Content-Säulen und Redaktionsplan</li><li>Reels, Posts, Karussells und Stories produzieren</li><li>Captions, Hashtags und Posting zur besten Zeit</li><li>Kommentare und Nachrichten im Blick behalten</li><li>Monatliche Auswertung: was läuft, was wir ändern</li></ul>
-      <a class="btn fill mag" href="#kontakt" data-p="Social Media Komplett">Kanal aufbauen lassen <span class="ar">→</span></a></div>
-  </div>
+  <h2 class="split">Drei Leistungen. <span class="gt">Ein Ansprechpartner.</span></h2>
+  <p class="lead rv">Such dir aus, was du brauchst. Jedes Angebot passen wir an deine Marke an, der Preis richtet sich nach dem Umfang.</p>
+  <div class="plans" id="plans"></div>
 </div></section>
 
 <style>
@@ -377,28 +370,6 @@ main,footer,nav,.legal{position:relative;z-index:1}
   <div class="tl" id="tl"><div class="fill"></div></div>
 </div></section>
 
-<style>
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px;align-items:stretch}
-.plan{position:relative;border-radius:30px;padding:34px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-.plan:hover{transform:translateY(-6px)}
-.plan.hot{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from var(--a),#ff5a3c,#ffc27a,#2a2a30 40%,#2a2a30 60%,#ff5a3c) border-box;border:1.5px solid transparent;animation:spin 5s linear infinite;box-shadow:0 30px 80px -30px rgba(255,90,60,.5)}
-@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
-@keyframes spin{to{--a:360deg}}
-.plan .t{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.plan h3{font-size:26px;margin:0}
-.badge{background:var(--grad);color:#fff;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px}
-.plan .d{color:var(--mut);font-size:15px;min-height:3em;margin:12px 0 6px}
-.price{font:800 28px/1.1 var(--disp);font-stretch:112%;margin:6px 0 22px;letter-spacing:-.02em}
-.plan ul{padding:0;margin:0 0 28px;list-style:none;flex:1}.plan li{padding:11px 0 11px 30px;position:relative;font-size:15.5px;border-top:1px solid var(--line)}
-.plan li::before{content:"";position:absolute;left:3px;top:18px;width:11px;height:6px;border-left:2px solid var(--co);border-bottom:2px solid var(--co);transform:rotate(-45deg)}
-@media(max-width:900px){.plans{grid-template-columns:1fr}}
-</style>
-<section class="band" id="pakete"><div class="wrap">
-  <div class="eyebrow rv">Pakete</div>
-  <h2 class="split">Klein starten, <span class="gt">groß wachsen.</span></h2>
-  <p class="lead rv">Jedes Angebot passen wir an deine Marke an. Ein Testvideo ist der einfachste Einstieg.</p>
-  <div class="plans" id="plans"></div>
-</div></section>
 
 <style>
 .team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:50px}
@@ -462,7 +433,7 @@ select option{background:#151518}
   <form id="f" novalidate class="rv" style="--d:.15s">
     <div class="row2"><label>Name<input id="n" required autocomplete="name"></label><label>Firma / Marke<input id="c" autocomplete="organization"></label></div>
     <label>E-Mail<input id="e" type="email" required autocomplete="email"></label>
-    <label>Paket<select id="p"><option>Noch unsicher</option><option>Test-Video</option><option>Starter</option><option>Social Media Komplett</option></select></label>
+    <label>Leistung<select id="p"><option>Noch unsicher</option><option>Werbevideo</option><option>Bilder &amp; Posts</option><option>Social Media Komplett</option></select></label>
     <label>Worum geht es?<textarea id="m" rows="4" required placeholder="Produkt, Ziel, Plattform, Zeitrahmen"></textarea></label>
     <label class="chk"><input type="checkbox" id="dp" required><span>Ich habe die <a href="#datenschutz">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden.</span></label>
     <input type="text" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;min-height:0;padding:0;border:0">
@@ -609,10 +580,10 @@ const steps=[['Erstgespräch','15 Minuten per Telefon oder Call: Produkt, Zielgr
 $('#tl').insertAdjacentHTML('beforeend',steps.map((s,i)=>`<div class="st rv"><small>SCHRITT 0${i+1}</small><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join(''));
 
 const plans=[
- {n:'Test-Video',d:'Zum Kennenlernen: ein Video, volles Ergebnis.',f:['1 Werbe-Short bis 30 s','Skript und Hook','Echte Sprecherstimme','1 Korrekturrunde']},
- {n:'Starter',d:'Für Marken, die regelmäßig sichtbar sein wollen.',hot:1,f:['3 Werbe-Shorts','2 Hook-Varianten pro Video','Untertitel und Musik','2 Korrekturrunden','Lieferung in 9:16 und 1:1']},
- {n:'Social Media Komplett',d:'Wir bauen deinen Kanal auf und betreuen ihn laufend.',f:['Kanal-Aufbau oder Neustart (Profil, Bio, Highlights, Design)','Content-Strategie und Redaktionsplan','Reels, Posts und Stories jeden Monat','Captions, Hashtags und Posting für dich','Kommentare und Nachrichten im Blick','Monatliches Auswertungsgespräch']}];
-$('#plans').innerHTML=plans.map((p,i)=>`<div class="plan rv${p.hot?' hot':''}" style="--d:${i*.1}s"><div class="t"><h3>${p.n}</h3>${p.hot?'<span class="badge">Beliebt</span>':''}</div><p class="d">${p.d}</p><div class="price">Preis auf Anfrage</div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${p.hot?' fill':''} mag" href="#kontakt" data-p="${p.n}">Anfragen <span class="ar">→</span></a></div>`).join('');
+ {k:'01',n:'Werbevideo',d:'Kurze Spots im Hochformat für dein Produkt oder deine Marke.',f:['Skript und Hook','KI-Visuals, echte Sprecherstimme, Musik','Untertitel, fertig zum Posten','Für Reels, TikTok, Shorts und Anzeigen']},
+ {k:'02',n:'Bilder & Posts',d:'Einzelne Posts, Karussells und Story-Grafiken in deinem Look.',f:['Produkt- und Werbebilder mit KI','Karussells und Story-Grafiken','Texte und Captions dazu','In allen Formaten für Social Media']},
+ {k:'03',n:'Social Media Komplett',d:'Wir bauen deinen Kanal auf und betreuen ihn laufend.',hot:1,f:['Profil einrichten: Bio, Highlights, Design','Strategie und Redaktionsplan','Videos, Bilder und Posts jeden Monat','Posting, Kommentare und Nachrichten','Monatliche Auswertung']}];
+$('#plans').innerHTML=plans.map((p,i)=>`<div class="plan rv${p.hot?' hot':''}" style="--d:${i*.1}s"><div class="k">${p.k}</div><div class="t"><h3>${p.n}</h3></div><p class="d">${p.d}</p><div class="price">Preis auf Anfrage</div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${p.hot?' fill':''} mag" href="#kontakt" data-p="${p.n}">Anfragen <span class="ar">→</span></a></div>`).join('');
 $$('[data-p]').forEach(a=>a.addEventListener('click',()=>{$('#p').value=a.dataset.p}));
 
 const ppl=[{n:'Lukas Gehring',i:'LG',t:'4367763691283',d:'+43 677 636 912 83'},{n:'Noah Erkenger',i:'NE',t:'4368184460602',d:'+43 681 844 606 02',b:1}];
@@ -626,7 +597,7 @@ const faqs=[
  ['Brauche ich eigenes Videomaterial?','Nein. Produktfotos und dein Logo reichen meistens. Vorhandenes Material bauen wir gerne ein.'],
  ['Darf ich die Videos überall nutzen?','Ja, nach Bezahlung darfst du sie für deine eigene Werbung auf allen Kanälen verwenden, auch als Anzeige.'],
  ['Werden die Videos als KI gekennzeichnet?','Ja, wo es gesetzlich nötig ist. Transparenz schützt auch deine Marke.'],
- ['Was, wenn mir das Video nicht gefällt?','Korrekturrunden sind in jedem Paket enthalten. Wir passen an, bis es zu deiner Marke passt.']];
+ ['Was, wenn mir das Video nicht gefällt?','Korrekturrunden sind immer enthalten. Wir passen an, bis es zu deiner Marke passt.']];
 $('#faqs').innerHTML=faqs.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 
 /* ---- form ---- */
@@ -636,12 +607,12 @@ f.addEventListener('submit',e=>{e.preventDefault();
  if(!val('n')||!/^\S+@\S+\.\S+$/.test(val('e'))||!val('m')||!$('#dp').checked){ok.style.display='block';ok.textContent='Bitte Name, gültige E-Mail, Nachricht ausfüllen und Datenschutz bestätigen.';return}
  if(val('hp'))return;
  const subj='Anfrage über flowaro – '+(val('c')||val('n'));
- const body=`Name: ${val('n')}\nFirma: ${val('c')}\nE-Mail: ${val('e')}\nPaket: ${val('p')}\n\n${val('m')}`;
+ const body=`Name: ${val('n')}\nFirma: ${val('c')}\nE-Mail: ${val('e')}\nLeistung: ${val('p')}\n\n${val('m')}`;
  const sb=$('#sb');sb.disabled=true;sb.textContent='Wird gesendet …';
  const msg=(txt,href)=>{ok.style.display='block';ok.innerHTML='';const t=document.createElement('p');t.style.margin=href?'0 0 10px':'0';t.textContent=txt;ok.append(t);
   if(href){const a=document.createElement('a');a.href=href;a.textContent='Per E-Mail-Programm senden';a.className='btn fill';ok.append(a)}};
  fetch('https://formsubmit.co/ajax/info@flowaro.net',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-  body:JSON.stringify({_subject:subj,_template:'table',_captcha:'false',Name:val('n'),Firma:val('c'),email:val('e'),Paket:val('p'),Nachricht:val('m')})})
+  body:JSON.stringify({_subject:subj,_template:'table',_captcha:'false',Name:val('n'),Firma:val('c'),email:val('e'),Leistung:val('p'),Nachricht:val('m')})})
  .then(r=>r.json()).then(d=>{if(String(d.success)!=='true')throw 0;msg('Danke! Deine Anfrage ist bei uns eingegangen. Wir melden uns innerhalb von 24 Stunden.');f.reset()})
  .catch(()=>msg('Das Senden hat gerade nicht geklappt. Du kannst die Anfrage direkt per E-Mail schicken: info@flowaro.net','mailto:info@flowaro.net?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)))
  .finally(()=>{sb.disabled=false;sb.innerHTML='Anfrage senden <span class="ar">→</span>'});
